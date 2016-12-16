@@ -14,6 +14,9 @@
 
 from kubernetes import client, config
 from kubernetes.client import configuration
+# install pick using "pip install pick". It is not included
+# as a dependency because it only used in examples
+from pick import pick
 
 
 def main():
@@ -22,25 +25,12 @@ def main():
         print("Cannot find any context in kube-config file.")
         return
     contexts = [context['name'] for context in contexts]
-    active_context = active_context['name']
-    for i, context in enumerate(contexts):
-        format_str = "%d. %s"
-        if context == active_context:
-            format_str = "* " + format_str
-        print(format_str % (i, context))
-    context = input("Enter context number: ")
-    context = int(context)
-    if context not in range(len(contexts)):
-        print(
-            "Number out of range. Using default context %s." %
-            active_context)
-        context_name = active_context
-    else:
-        context_name = contexts[context]
-
+    active_index = contexts.index(active_context['name'])
+    option, _ = pick(contexts, title="Pick the context to load",
+                     default_index=active_index)
     # Configs can be set in Configuration class directly or using helper
     # utility
-    config.load_kube_config(context=context_name)
+    config.load_kube_config(context=option)
 
     print("Active host is %s" % configuration.host)
 
