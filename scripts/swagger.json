@@ -2,7 +2,7 @@
   "swagger": "2.0",
   "info": {
     "title": "Kubernetes",
-    "version": "v1.13.1"
+    "version": "v1.13.4"
   },
   "paths": {
     "/api/": {
@@ -796,7 +796,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -871,7 +872,8 @@
           "group": "",
           "kind": "Binding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -1056,7 +1058,8 @@
           "group": "",
           "kind": "ConfigMap",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ConfigMap",
@@ -1277,7 +1280,8 @@
           "group": "",
           "kind": "ConfigMap",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ConfigMap",
@@ -1355,7 +1359,8 @@
           "group": "",
           "kind": "ConfigMap",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ConfigMap",
@@ -1410,7 +1415,8 @@
           "group": "",
           "kind": "ConfigMap",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -1589,7 +1595,8 @@
           "group": "",
           "kind": "Endpoints",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Endpoints",
@@ -1810,7 +1817,8 @@
           "group": "",
           "kind": "Endpoints",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete Endpoints",
@@ -1888,7 +1896,8 @@
           "group": "",
           "kind": "Endpoints",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Endpoints",
@@ -1943,7 +1952,8 @@
           "group": "",
           "kind": "Endpoints",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -2122,7 +2132,8 @@
           "group": "",
           "kind": "Event",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Event",
@@ -2343,7 +2354,8 @@
           "group": "",
           "kind": "Event",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an Event",
@@ -2421,7 +2433,8 @@
           "group": "",
           "kind": "Event",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Event",
@@ -2476,7 +2489,8 @@
           "group": "",
           "kind": "Event",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -2655,7 +2669,8 @@
           "group": "",
           "kind": "LimitRange",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of LimitRange",
@@ -2876,7 +2891,8 @@
           "group": "",
           "kind": "LimitRange",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a LimitRange",
@@ -2954,7 +2970,8 @@
           "group": "",
           "kind": "LimitRange",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified LimitRange",
@@ -3009,7 +3026,8 @@
           "group": "",
           "kind": "LimitRange",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -3188,7 +3206,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PersistentVolumeClaim",
@@ -3409,7 +3428,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PersistentVolumeClaim",
@@ -3487,7 +3507,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PersistentVolumeClaim",
@@ -3542,7 +3563,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -3662,7 +3684,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified PersistentVolumeClaim",
@@ -3717,7 +3740,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -3896,7 +3920,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Pod",
@@ -4117,7 +4142,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Pod",
@@ -4195,7 +4221,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Pod",
@@ -4250,7 +4277,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -4455,7 +4483,8 @@
           "group": "",
           "kind": "Binding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -4553,7 +4582,8 @@
           "group": "policy",
           "kind": "Eviction",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -5544,7 +5574,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Pod",
@@ -5599,7 +5630,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -5778,7 +5810,8 @@
           "group": "",
           "kind": "PodTemplate",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PodTemplate",
@@ -5999,7 +6032,8 @@
           "group": "",
           "kind": "PodTemplate",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PodTemplate",
@@ -6077,7 +6111,8 @@
           "group": "",
           "kind": "PodTemplate",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PodTemplate",
@@ -6132,7 +6167,8 @@
           "group": "",
           "kind": "PodTemplate",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -6311,7 +6347,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ReplicationController",
@@ -6532,7 +6569,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ReplicationController",
@@ -6610,7 +6648,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ReplicationController",
@@ -6665,7 +6704,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -6785,7 +6825,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified ReplicationController",
@@ -6840,7 +6881,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -6960,7 +7002,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified ReplicationController",
@@ -7015,7 +7058,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -7194,7 +7238,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ResourceQuota",
@@ -7415,7 +7460,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ResourceQuota",
@@ -7493,7 +7539,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ResourceQuota",
@@ -7548,7 +7595,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -7668,7 +7716,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified ResourceQuota",
@@ -7723,7 +7772,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -7902,7 +7952,8 @@
           "group": "",
           "kind": "Secret",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Secret",
@@ -8123,7 +8174,8 @@
           "group": "",
           "kind": "Secret",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Secret",
@@ -8201,7 +8253,8 @@
           "group": "",
           "kind": "Secret",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Secret",
@@ -8256,7 +8309,8 @@
           "group": "",
           "kind": "Secret",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -8435,7 +8489,8 @@
           "group": "",
           "kind": "ServiceAccount",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ServiceAccount",
@@ -8656,7 +8711,8 @@
           "group": "",
           "kind": "ServiceAccount",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ServiceAccount",
@@ -8734,7 +8790,8 @@
           "group": "",
           "kind": "ServiceAccount",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ServiceAccount",
@@ -8789,7 +8846,8 @@
           "group": "",
           "kind": "ServiceAccount",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -8968,7 +9026,8 @@
           "group": "",
           "kind": "Service",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -9103,7 +9162,8 @@
           "group": "",
           "kind": "Service",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Service",
@@ -9181,7 +9241,8 @@
           "group": "",
           "kind": "Service",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Service",
@@ -9236,7 +9297,8 @@
           "group": "",
           "kind": "Service",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -9880,7 +9942,8 @@
           "group": "",
           "kind": "Service",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Service",
@@ -9935,7 +9998,8 @@
           "group": "",
           "kind": "Service",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -10071,7 +10135,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Namespace",
@@ -10149,7 +10214,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Namespace",
@@ -10204,7 +10270,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -10274,7 +10341,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -10393,7 +10461,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Namespace",
@@ -10448,7 +10517,8 @@
           "group": "",
           "kind": "Namespace",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -10619,7 +10689,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Node",
@@ -10832,7 +10903,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Node",
@@ -10910,7 +10982,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Node",
@@ -10965,7 +11038,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -11585,7 +11659,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Node",
@@ -11640,7 +11715,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -11915,7 +11991,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PersistentVolume",
@@ -12128,7 +12205,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PersistentVolume",
@@ -12206,7 +12284,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PersistentVolume",
@@ -12261,7 +12340,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -12373,7 +12453,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified PersistentVolume",
@@ -12428,7 +12509,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -16552,7 +16634,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "InitializerConfiguration",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of InitializerConfiguration",
@@ -16765,7 +16848,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "InitializerConfiguration",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an InitializerConfiguration",
@@ -16843,7 +16927,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "InitializerConfiguration",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified InitializerConfiguration",
@@ -16898,7 +16983,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "InitializerConfiguration",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -17244,7 +17330,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "MutatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of MutatingWebhookConfiguration",
@@ -17457,7 +17544,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "MutatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a MutatingWebhookConfiguration",
@@ -17535,7 +17623,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "MutatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified MutatingWebhookConfiguration",
@@ -17590,7 +17679,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "MutatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -17761,7 +17851,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "ValidatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ValidatingWebhookConfiguration",
@@ -17974,7 +18065,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "ValidatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ValidatingWebhookConfiguration",
@@ -18052,7 +18144,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "ValidatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ValidatingWebhookConfiguration",
@@ -18107,7 +18200,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "ValidatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -18628,7 +18722,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of CustomResourceDefinition",
@@ -18841,7 +18936,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a CustomResourceDefinition",
@@ -18919,7 +19015,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified CustomResourceDefinition",
@@ -18974,7 +19071,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -19086,7 +19184,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified CustomResourceDefinition",
@@ -19141,7 +19240,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -19520,7 +19620,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of APIService",
@@ -19733,7 +19834,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an APIService",
@@ -19811,7 +19913,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified APIService",
@@ -19866,7 +19969,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -19978,7 +20082,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified APIService",
@@ -20033,7 +20138,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -20379,7 +20485,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of APIService",
@@ -20592,7 +20699,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an APIService",
@@ -20670,7 +20778,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified APIService",
@@ -20725,7 +20834,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -20837,7 +20947,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified APIService",
@@ -20892,7 +21003,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -21583,7 +21695,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ControllerRevision",
@@ -21804,7 +21917,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ControllerRevision",
@@ -21882,7 +21996,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ControllerRevision",
@@ -21937,7 +22052,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -22116,7 +22232,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of DaemonSet",
@@ -22337,7 +22454,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a DaemonSet",
@@ -22415,7 +22533,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified DaemonSet",
@@ -22470,7 +22589,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -22590,7 +22710,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified DaemonSet",
@@ -22645,7 +22766,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -22824,7 +22946,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Deployment",
@@ -23045,7 +23168,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Deployment",
@@ -23123,7 +23247,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Deployment",
@@ -23178,7 +23303,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -23298,7 +23424,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified Deployment",
@@ -23353,7 +23480,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -23473,7 +23601,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Deployment",
@@ -23528,7 +23657,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -23707,7 +23837,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ReplicaSet",
@@ -23928,7 +24059,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ReplicaSet",
@@ -24006,7 +24138,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ReplicaSet",
@@ -24061,7 +24194,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -24181,7 +24315,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified ReplicaSet",
@@ -24236,7 +24371,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -24356,7 +24492,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified ReplicaSet",
@@ -24411,7 +24548,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -24590,7 +24728,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of StatefulSet",
@@ -24811,7 +24950,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a StatefulSet",
@@ -24889,7 +25029,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified StatefulSet",
@@ -24944,7 +25085,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -25064,7 +25206,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified StatefulSet",
@@ -25119,7 +25262,8 @@
           "group": "autoscaling",
           "kind": "Scale",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -25239,7 +25383,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified StatefulSet",
@@ -25294,7 +25439,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -27047,7 +27193,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ControllerRevision",
@@ -27268,7 +27415,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ControllerRevision",
@@ -27346,7 +27494,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ControllerRevision",
@@ -27401,7 +27550,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -27580,7 +27730,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Deployment",
@@ -27801,7 +27952,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Deployment",
@@ -27879,7 +28031,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Deployment",
@@ -27934,7 +28087,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -28018,7 +28172,8 @@
           "group": "apps",
           "kind": "DeploymentRollback",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -28152,7 +28307,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified Deployment",
@@ -28207,7 +28363,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -28327,7 +28484,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Deployment",
@@ -28382,7 +28540,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -28561,7 +28720,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of StatefulSet",
@@ -28782,7 +28942,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a StatefulSet",
@@ -28860,7 +29021,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified StatefulSet",
@@ -28915,7 +29077,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -29035,7 +29198,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified StatefulSet",
@@ -29090,7 +29254,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -29210,7 +29375,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified StatefulSet",
@@ -29265,7 +29431,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -30568,7 +30735,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ControllerRevision",
@@ -30789,7 +30957,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ControllerRevision",
@@ -30867,7 +31036,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ControllerRevision",
@@ -30922,7 +31092,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -31101,7 +31272,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of DaemonSet",
@@ -31322,7 +31494,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a DaemonSet",
@@ -31400,7 +31573,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified DaemonSet",
@@ -31455,7 +31629,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -31575,7 +31750,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified DaemonSet",
@@ -31630,7 +31806,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -31809,7 +31986,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Deployment",
@@ -32030,7 +32208,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Deployment",
@@ -32108,7 +32287,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Deployment",
@@ -32163,7 +32343,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -32283,7 +32464,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified Deployment",
@@ -32338,7 +32520,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -32458,7 +32641,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Deployment",
@@ -32513,7 +32697,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -32692,7 +32877,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ReplicaSet",
@@ -32913,7 +33099,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ReplicaSet",
@@ -32991,7 +33178,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ReplicaSet",
@@ -33046,7 +33234,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -33166,7 +33355,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified ReplicaSet",
@@ -33221,7 +33411,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -33341,7 +33532,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified ReplicaSet",
@@ -33396,7 +33588,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -33575,7 +33768,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of StatefulSet",
@@ -33796,7 +33990,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a StatefulSet",
@@ -33874,7 +34069,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified StatefulSet",
@@ -33929,7 +34125,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -34049,7 +34246,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified StatefulSet",
@@ -34104,7 +34302,8 @@
           "group": "apps",
           "kind": "Scale",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -34224,7 +34423,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified StatefulSet",
@@ -34279,7 +34479,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -35857,7 +36058,8 @@
           "group": "auditregistration.k8s.io",
           "kind": "AuditSink",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of AuditSink",
@@ -36070,7 +36272,8 @@
           "group": "auditregistration.k8s.io",
           "kind": "AuditSink",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an AuditSink",
@@ -36148,7 +36351,8 @@
           "group": "auditregistration.k8s.io",
           "kind": "AuditSink",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified AuditSink",
@@ -36203,7 +36407,8 @@
           "group": "auditregistration.k8s.io",
           "kind": "AuditSink",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -36487,7 +36692,8 @@
           "group": "authentication.k8s.io",
           "kind": "TokenReview",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -36602,7 +36808,8 @@
           "group": "authentication.k8s.io",
           "kind": "TokenReview",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -36750,7 +36957,8 @@
           "group": "authorization.k8s.io",
           "kind": "LocalSubjectAccessReview",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -36840,7 +37048,8 @@
           "group": "authorization.k8s.io",
           "kind": "SelfSubjectAccessReview",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -36922,7 +37131,8 @@
           "group": "authorization.k8s.io",
           "kind": "SelfSubjectRulesReview",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -37004,7 +37214,8 @@
           "group": "authorization.k8s.io",
           "kind": "SubjectAccessReview",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -37119,7 +37330,8 @@
           "group": "authorization.k8s.io",
           "kind": "LocalSubjectAccessReview",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -37209,7 +37421,8 @@
           "group": "authorization.k8s.io",
           "kind": "SelfSubjectAccessReview",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -37291,7 +37504,8 @@
           "group": "authorization.k8s.io",
           "kind": "SelfSubjectRulesReview",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -37373,7 +37587,8 @@
           "group": "authorization.k8s.io",
           "kind": "SubjectAccessReview",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -37720,7 +37935,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of HorizontalPodAutoscaler",
@@ -37941,7 +38157,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a HorizontalPodAutoscaler",
@@ -38019,7 +38236,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified HorizontalPodAutoscaler",
@@ -38074,7 +38292,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -38194,7 +38413,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified HorizontalPodAutoscaler",
@@ -38249,7 +38469,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -38790,7 +39011,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of HorizontalPodAutoscaler",
@@ -39011,7 +39233,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a HorizontalPodAutoscaler",
@@ -39089,7 +39312,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified HorizontalPodAutoscaler",
@@ -39144,7 +39368,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -39264,7 +39489,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified HorizontalPodAutoscaler",
@@ -39319,7 +39545,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -39860,7 +40087,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of HorizontalPodAutoscaler",
@@ -40081,7 +40309,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a HorizontalPodAutoscaler",
@@ -40159,7 +40388,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified HorizontalPodAutoscaler",
@@ -40214,7 +40444,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -40334,7 +40565,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified HorizontalPodAutoscaler",
@@ -40389,7 +40621,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -40963,7 +41196,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Job",
@@ -41184,7 +41418,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Job",
@@ -41262,7 +41497,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Job",
@@ -41317,7 +41553,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -41437,7 +41674,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Job",
@@ -41492,7 +41730,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -42033,7 +42272,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of CronJob",
@@ -42254,7 +42494,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a CronJob",
@@ -42332,7 +42573,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified CronJob",
@@ -42387,7 +42629,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -42507,7 +42750,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified CronJob",
@@ -42562,7 +42806,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -43103,7 +43348,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of CronJob",
@@ -43324,7 +43570,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a CronJob",
@@ -43402,7 +43649,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified CronJob",
@@ -43457,7 +43705,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -43577,7 +43826,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified CronJob",
@@ -43632,7 +43882,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -44102,7 +44353,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of CertificateSigningRequest",
@@ -44315,7 +44567,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a CertificateSigningRequest",
@@ -44393,7 +44646,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified CertificateSigningRequest",
@@ -44448,7 +44702,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -44518,7 +44773,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -44637,7 +44893,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified CertificateSigningRequest",
@@ -44692,7 +44949,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -45175,7 +45433,8 @@
           "group": "coordination.k8s.io",
           "kind": "Lease",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Lease",
@@ -45396,7 +45655,8 @@
           "group": "coordination.k8s.io",
           "kind": "Lease",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Lease",
@@ -45474,7 +45734,8 @@
           "group": "coordination.k8s.io",
           "kind": "Lease",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Lease",
@@ -45529,7 +45790,8 @@
           "group": "coordination.k8s.io",
           "kind": "Lease",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -46103,7 +46365,8 @@
           "group": "events.k8s.io",
           "kind": "Event",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Event",
@@ -46324,7 +46587,8 @@
           "group": "events.k8s.io",
           "kind": "Event",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an Event",
@@ -46402,7 +46666,8 @@
           "group": "events.k8s.io",
           "kind": "Event",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Event",
@@ -46457,7 +46722,8 @@
           "group": "events.k8s.io",
           "kind": "Event",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -47239,7 +47505,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of DaemonSet",
@@ -47460,7 +47727,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a DaemonSet",
@@ -47538,7 +47806,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified DaemonSet",
@@ -47593,7 +47862,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -47713,7 +47983,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified DaemonSet",
@@ -47768,7 +48039,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -47947,7 +48219,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Deployment",
@@ -48168,7 +48441,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Deployment",
@@ -48246,7 +48520,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Deployment",
@@ -48301,7 +48576,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -48385,7 +48661,8 @@
           "group": "extensions",
           "kind": "DeploymentRollback",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -48519,7 +48796,8 @@
           "group": "extensions",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified Deployment",
@@ -48574,7 +48852,8 @@
           "group": "extensions",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -48694,7 +48973,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Deployment",
@@ -48749,7 +49029,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -48928,7 +49209,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Ingress",
@@ -49149,7 +49431,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete an Ingress",
@@ -49227,7 +49510,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Ingress",
@@ -49282,7 +49566,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -49402,7 +49687,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified Ingress",
@@ -49457,7 +49743,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -49636,7 +49923,8 @@
           "group": "extensions",
           "kind": "NetworkPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of NetworkPolicy",
@@ -49857,7 +50145,8 @@
           "group": "extensions",
           "kind": "NetworkPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a NetworkPolicy",
@@ -49935,7 +50224,8 @@
           "group": "extensions",
           "kind": "NetworkPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified NetworkPolicy",
@@ -49990,7 +50280,8 @@
           "group": "extensions",
           "kind": "NetworkPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -50169,7 +50460,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ReplicaSet",
@@ -50390,7 +50682,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ReplicaSet",
@@ -50468,7 +50761,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ReplicaSet",
@@ -50523,7 +50817,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -50643,7 +50938,8 @@
           "group": "extensions",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified ReplicaSet",
@@ -50698,7 +50994,8 @@
           "group": "extensions",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -50818,7 +51115,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified ReplicaSet",
@@ -50873,7 +51171,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -50993,7 +51292,8 @@
           "group": "extensions",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update scale of the specified ReplicationControllerDummy",
@@ -51048,7 +51348,8 @@
           "group": "extensions",
           "kind": "Scale",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -51331,7 +51632,8 @@
           "group": "extensions",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PodSecurityPolicy",
@@ -51544,7 +51846,8 @@
           "group": "extensions",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PodSecurityPolicy",
@@ -51622,7 +51925,8 @@
           "group": "extensions",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PodSecurityPolicy",
@@ -51677,7 +51981,8 @@
           "group": "extensions",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -53285,7 +53590,8 @@
           "group": "networking.k8s.io",
           "kind": "NetworkPolicy",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of NetworkPolicy",
@@ -53506,7 +53812,8 @@
           "group": "networking.k8s.io",
           "kind": "NetworkPolicy",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a NetworkPolicy",
@@ -53584,7 +53891,8 @@
           "group": "networking.k8s.io",
           "kind": "NetworkPolicy",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified NetworkPolicy",
@@ -53639,7 +53947,8 @@
           "group": "networking.k8s.io",
           "kind": "NetworkPolicy",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -54213,7 +54522,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PodDisruptionBudget",
@@ -54434,7 +54744,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PodDisruptionBudget",
@@ -54512,7 +54823,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PodDisruptionBudget",
@@ -54567,7 +54879,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -54687,7 +55000,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified PodDisruptionBudget",
@@ -54742,7 +55056,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -55025,7 +55340,8 @@
           "group": "policy",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PodSecurityPolicy",
@@ -55238,7 +55554,8 @@
           "group": "policy",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PodSecurityPolicy",
@@ -55316,7 +55633,8 @@
           "group": "policy",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PodSecurityPolicy",
@@ -55371,7 +55689,8 @@
           "group": "policy",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -55975,7 +56294,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ClusterRoleBinding",
@@ -56172,7 +56492,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ClusterRoleBinding",
@@ -56250,7 +56571,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ClusterRoleBinding",
@@ -56305,7 +56627,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -56476,7 +56799,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ClusterRole",
@@ -56673,7 +56997,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ClusterRole",
@@ -56751,7 +57076,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ClusterRole",
@@ -56806,7 +57132,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -56977,7 +57304,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of RoleBinding",
@@ -57182,7 +57510,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a RoleBinding",
@@ -57260,7 +57589,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified RoleBinding",
@@ -57315,7 +57645,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -57494,7 +57825,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Role",
@@ -57699,7 +58031,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Role",
@@ -57777,7 +58110,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Role",
@@ -57832,7 +58166,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -58986,7 +59321,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ClusterRoleBinding",
@@ -59183,7 +59519,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ClusterRoleBinding",
@@ -59261,7 +59598,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ClusterRoleBinding",
@@ -59316,7 +59654,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -59487,7 +59826,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ClusterRole",
@@ -59684,7 +60024,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ClusterRole",
@@ -59762,7 +60103,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ClusterRole",
@@ -59817,7 +60159,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -59988,7 +60331,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of RoleBinding",
@@ -60193,7 +60537,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a RoleBinding",
@@ -60271,7 +60616,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified RoleBinding",
@@ -60326,7 +60672,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -60505,7 +60852,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Role",
@@ -60710,7 +61058,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Role",
@@ -60788,7 +61137,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Role",
@@ -60843,7 +61193,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -61997,7 +62348,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ClusterRoleBinding",
@@ -62194,7 +62546,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ClusterRoleBinding",
@@ -62272,7 +62625,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ClusterRoleBinding",
@@ -62327,7 +62681,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -62498,7 +62853,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of ClusterRole",
@@ -62695,7 +63051,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a ClusterRole",
@@ -62773,7 +63130,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified ClusterRole",
@@ -62828,7 +63186,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -62999,7 +63358,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of RoleBinding",
@@ -63204,7 +63564,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a RoleBinding",
@@ -63282,7 +63643,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified RoleBinding",
@@ -63337,7 +63699,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -63516,7 +63879,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of Role",
@@ -63721,7 +64085,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a Role",
@@ -63799,7 +64164,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified Role",
@@ -63854,7 +64220,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -65041,7 +65408,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PriorityClass",
@@ -65254,7 +65622,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PriorityClass",
@@ -65332,7 +65701,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PriorityClass",
@@ -65387,7 +65757,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -65733,7 +66104,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PriorityClass",
@@ -65946,7 +66318,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PriorityClass",
@@ -66024,7 +66397,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PriorityClass",
@@ -66079,7 +66453,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -66458,7 +66833,8 @@
           "group": "settings.k8s.io",
           "kind": "PodPreset",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of PodPreset",
@@ -66679,7 +67055,8 @@
           "group": "settings.k8s.io",
           "kind": "PodPreset",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a PodPreset",
@@ -66757,7 +67134,8 @@
           "group": "settings.k8s.io",
           "kind": "PodPreset",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified PodPreset",
@@ -66812,7 +67190,8 @@
           "group": "settings.k8s.io",
           "kind": "PodPreset",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -67386,7 +67765,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of StorageClass",
@@ -67599,7 +67979,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a StorageClass",
@@ -67677,7 +68058,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified StorageClass",
@@ -67732,7 +68114,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -67903,7 +68286,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of VolumeAttachment",
@@ -68116,7 +68500,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a VolumeAttachment",
@@ -68194,7 +68579,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified VolumeAttachment",
@@ -68249,7 +68635,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -68361,7 +68748,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update status of the specified VolumeAttachment",
@@ -68416,7 +68804,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -68904,7 +69293,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of VolumeAttachment",
@@ -69117,7 +69507,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a VolumeAttachment",
@@ -69195,7 +69586,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified VolumeAttachment",
@@ -69250,7 +69642,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -69596,7 +69989,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of StorageClass",
@@ -69809,7 +70203,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a StorageClass",
@@ -69887,7 +70282,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified StorageClass",
@@ -69942,7 +70338,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -70113,7 +70510,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete collection of VolumeAttachment",
@@ -70326,7 +70724,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "delete": {
         "description": "delete a VolumeAttachment",
@@ -70404,7 +70803,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "patch": {
         "description": "partially update the specified VolumeAttachment",
@@ -70459,7 +70859,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "parameters": [
         {
@@ -70865,6 +71266,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -70941,6 +71343,13 @@
           {
             "uniqueItems": true,
             "in": "query",
+            "type": "integer",
+            "description": "Timeout for the list/watch call. This limits the duration of the call, regardless of any activity or inactivity.",
+            "name": "timeoutSeconds"
+          },
+          {
+            "uniqueItems": true,
+            "in": "query",
             "type": "boolean",
             "name": "watch",
             "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications."
@@ -70990,6 +71399,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71059,6 +71469,13 @@
           {
             "uniqueItems": true,
             "in": "query",
+            "type": "integer",
+            "description": "Timeout for the list/watch call. This limits the duration of the call, regardless of any activity or inactivity.",
+            "name": "timeoutSeconds"
+          },
+          {
+            "uniqueItems": true,
+            "in": "query",
             "type": "boolean",
             "name": "watch",
             "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications."
@@ -71115,6 +71532,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71155,6 +71573,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71254,6 +71673,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71292,6 +71712,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71350,6 +71771,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71461,6 +71883,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71501,6 +71924,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71614,6 +72038,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71654,6 +72079,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71753,6 +72179,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71791,6 +72218,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71849,6 +72277,7 @@
         "produces": [
           "application/json"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71953,6 +72382,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
@@ -71993,6 +72423,7 @@
           "application/yaml",
           "application/vnd.kubernetes.protobuf"
         ],
+        "x-codegen-request-body-name": "body",
         "tags": [
           "custom_objects"
         ],
