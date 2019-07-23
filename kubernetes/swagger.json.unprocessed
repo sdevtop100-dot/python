@@ -18300,7 +18300,7 @@
   },
   "info": {
     "title": "Kubernetes",
-    "version": "v1.14.1"
+    "version": "v1.14.4"
   },
   "paths": {
     "/api/": {
