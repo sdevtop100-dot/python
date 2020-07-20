@@ -21081,13 +21081,6 @@
         "operationId": "deleteCollectionNamespacedConfigMap",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -21163,13 +21156,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -21199,7 +21185,8 @@
           "group": "",
           "kind": "ConfigMap",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -21689,13 +21676,6 @@
         "operationId": "deleteCollectionNamespacedEndpoints",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -21771,13 +21751,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -21807,7 +21780,8 @@
           "group": "",
           "kind": "Endpoints",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -22297,13 +22271,6 @@
         "operationId": "deleteCollectionNamespacedEvent",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -22379,13 +22346,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -22415,7 +22375,8 @@
           "group": "",
           "kind": "Event",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -22905,13 +22866,6 @@
         "operationId": "deleteCollectionNamespacedLimitRange",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -22987,13 +22941,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -23023,7 +22970,8 @@
           "group": "",
           "kind": "LimitRange",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -23513,13 +23461,6 @@
         "operationId": "deleteCollectionNamespacedPersistentVolumeClaim",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -23595,13 +23536,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -23631,7 +23565,8 @@
           "group": "",
           "kind": "PersistentVolumeClaim",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -24320,13 +24255,6 @@
         "operationId": "deleteCollectionNamespacedPod",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -24402,13 +24330,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -24438,7 +24359,8 @@
           "group": "",
           "kind": "Pod",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -26303,13 +26225,6 @@
         "operationId": "deleteCollectionNamespacedPodTemplate",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -26385,13 +26300,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -26421,7 +26329,8 @@
           "group": "",
           "kind": "PodTemplate",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -26911,13 +26820,6 @@
         "operationId": "deleteCollectionNamespacedReplicationController",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -26993,13 +26895,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -27029,7 +26924,8 @@
           "group": "",
           "kind": "ReplicationController",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -27917,13 +27813,6 @@
         "operationId": "deleteCollectionNamespacedResourceQuota",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -27999,13 +27888,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -28035,7 +27917,8 @@
           "group": "",
           "kind": "ResourceQuota",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -28724,13 +28607,6 @@
         "operationId": "deleteCollectionNamespacedSecret",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -28806,13 +28682,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -28842,7 +28711,8 @@
           "group": "",
           "kind": "Secret",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -29332,13 +29202,6 @@
         "operationId": "deleteCollectionNamespacedServiceAccount",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -29414,13 +29277,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -29450,7 +29306,8 @@
           "group": "",
           "kind": "ServiceAccount",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -31804,13 +31661,6 @@
         "operationId": "deleteCollectionNode",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -31886,13 +31736,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -31922,7 +31765,8 @@
           "group": "",
           "kind": "Node",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -33199,13 +33043,6 @@
         "operationId": "deleteCollectionPersistentVolume",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -33281,13 +33118,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -33317,7 +33147,8 @@
           "group": "",
           "kind": "PersistentVolume",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -37935,13 +37766,6 @@
         "operationId": "deleteCollectionMutatingWebhookConfiguration",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -38017,13 +37841,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -38053,7 +37870,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "MutatingWebhookConfiguration",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -38527,13 +38345,6 @@
         "operationId": "deleteCollectionValidatingWebhookConfiguration",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -38609,13 +38420,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -38645,7 +38449,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "ValidatingWebhookConfiguration",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -39436,13 +39241,6 @@
         "operationId": "deleteCollectionMutatingWebhookConfiguration",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -39518,13 +39316,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -39554,7 +39345,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "MutatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -40028,13 +39820,6 @@
         "operationId": "deleteCollectionValidatingWebhookConfiguration",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -40110,13 +39895,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -40146,7 +39924,8 @@
           "group": "admissionregistration.k8s.io",
           "kind": "ValidatingWebhookConfiguration",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -40970,13 +40749,6 @@
         "operationId": "deleteCollectionCustomResourceDefinition",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -41052,13 +40824,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -41088,7 +40853,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -41928,13 +41694,6 @@
         "operationId": "deleteCollectionCustomResourceDefinition",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -42010,13 +41769,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -42046,7 +41798,8 @@
           "group": "apiextensions.k8s.io",
           "kind": "CustomResourceDefinition",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -42919,13 +42672,6 @@
         "operationId": "deleteCollectionAPIService",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -43001,13 +42747,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -43037,7 +42776,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -43877,13 +43617,6 @@
         "operationId": "deleteCollectionAPIService",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -43959,13 +43692,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -43995,7 +43721,8 @@
           "group": "apiregistration.k8s.io",
           "kind": "APIService",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -45180,13 +44907,6 @@
         "operationId": "deleteCollectionNamespacedControllerRevision",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -45262,13 +44982,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -45298,7 +45011,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -45788,13 +45502,6 @@
         "operationId": "deleteCollectionNamespacedDaemonSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -45870,13 +45577,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -45906,7 +45606,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -46595,13 +46296,6 @@
         "operationId": "deleteCollectionNamespacedDeployment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -46677,13 +46371,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -46713,7 +46400,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -47601,13 +47289,6 @@
         "operationId": "deleteCollectionNamespacedReplicaSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -47683,13 +47364,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -47719,7 +47393,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -48607,13 +48282,6 @@
         "operationId": "deleteCollectionNamespacedStatefulSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -48689,13 +48357,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -48725,7 +48386,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -51187,13 +50849,6 @@
         "operationId": "deleteCollectionNamespacedControllerRevision",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -51269,13 +50924,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -51305,7 +50953,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -51795,13 +51444,6 @@
         "operationId": "deleteCollectionNamespacedDeployment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -51877,13 +51519,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -51913,7 +51548,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -52900,13 +52536,6 @@
         "operationId": "deleteCollectionNamespacedStatefulSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -52982,13 +52611,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -53018,7 +52640,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -55030,13 +54653,6 @@
         "operationId": "deleteCollectionNamespacedControllerRevision",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -55112,13 +54728,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -55148,7 +54757,8 @@
           "group": "apps",
           "kind": "ControllerRevision",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -55638,13 +55248,6 @@
         "operationId": "deleteCollectionNamespacedDaemonSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -55720,13 +55323,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -55756,7 +55352,8 @@
           "group": "apps",
           "kind": "DaemonSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -56445,13 +56042,6 @@
         "operationId": "deleteCollectionNamespacedDeployment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -56527,13 +56117,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -56563,7 +56146,8 @@
           "group": "apps",
           "kind": "Deployment",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -57451,13 +57035,6 @@
         "operationId": "deleteCollectionNamespacedReplicaSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -57533,13 +57110,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -57569,7 +57139,8 @@
           "group": "apps",
           "kind": "ReplicaSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -58457,13 +58028,6 @@
         "operationId": "deleteCollectionNamespacedStatefulSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -58539,13 +58103,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -58575,7 +58132,8 @@
           "group": "apps",
           "kind": "StatefulSet",
           "version": "v1beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -60862,13 +60420,6 @@
         "operationId": "deleteCollectionAuditSink",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -60944,13 +60495,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -60980,7 +60524,8 @@
           "group": "auditregistration.k8s.io",
           "kind": "AuditSink",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -62810,13 +62355,6 @@
         "operationId": "deleteCollectionNamespacedHorizontalPodAutoscaler",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -62892,13 +62430,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -62928,7 +62459,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -63979,13 +63511,6 @@
         "operationId": "deleteCollectionNamespacedHorizontalPodAutoscaler",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -64061,13 +63586,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -64097,7 +63615,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -65148,13 +64667,6 @@
         "operationId": "deleteCollectionNamespacedHorizontalPodAutoscaler",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -65230,13 +64742,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -65266,7 +64771,8 @@
           "group": "autoscaling",
           "kind": "HorizontalPodAutoscaler",
           "version": "v2beta2"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -66350,13 +65856,6 @@
         "operationId": "deleteCollectionNamespacedJob",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -66432,13 +65931,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -66468,7 +65960,8 @@
           "group": "batch",
           "kind": "Job",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -67519,13 +67012,6 @@
         "operationId": "deleteCollectionNamespacedCronJob",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -67601,13 +67087,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -67637,7 +67116,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -68688,13 +68168,6 @@
         "operationId": "deleteCollectionNamespacedCronJob",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -68770,13 +68243,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -68806,7 +68272,8 @@
           "group": "batch",
           "kind": "CronJob",
           "version": "v2alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -69786,13 +69253,6 @@
         "operationId": "deleteCollectionCertificateSigningRequest",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -69868,13 +69328,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -69904,7 +69357,8 @@
           "group": "certificates.k8s.io",
           "kind": "CertificateSigningRequest",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -70966,13 +70420,6 @@
         "operationId": "deleteCollectionNamespacedLease",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -71048,13 +70495,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -71084,7 +70524,8 @@
           "group": "coordination.k8s.io",
           "kind": "Lease",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -71936,13 +71377,6 @@
         "operationId": "deleteCollectionNamespacedLease",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -72018,13 +71452,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -72054,7 +71481,8 @@
           "group": "coordination.k8s.io",
           "kind": "Lease",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -72939,13 +72367,6 @@
         "operationId": "deleteCollectionNamespacedEndpointSlice",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -73021,13 +72442,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -73057,7 +72471,8 @@
           "group": "discovery.k8s.io",
           "kind": "EndpointSlice",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -73942,13 +73357,6 @@
         "operationId": "deleteCollectionNamespacedEvent",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -74024,13 +73432,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -74060,7 +73461,8 @@
           "group": "events.k8s.io",
           "kind": "Event",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -75153,13 +74555,6 @@
         "operationId": "deleteCollectionNamespacedDaemonSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -75235,13 +74630,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -75271,7 +74659,8 @@
           "group": "extensions",
           "kind": "DaemonSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -75960,13 +75349,6 @@
         "operationId": "deleteCollectionNamespacedDeployment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -76042,13 +75424,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -76078,7 +75453,8 @@
           "group": "extensions",
           "kind": "Deployment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -77065,13 +76441,6 @@
         "operationId": "deleteCollectionNamespacedIngress",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -77147,13 +76516,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -77183,7 +76545,8 @@
           "group": "extensions",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -77872,13 +77235,6 @@
         "operationId": "deleteCollectionNamespacedNetworkPolicy",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -77954,13 +77310,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -77990,7 +77339,8 @@
           "group": "extensions",
           "kind": "NetworkPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -78480,13 +77830,6 @@
         "operationId": "deleteCollectionNamespacedReplicaSet",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -78562,13 +77905,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -78598,7 +77934,8 @@
           "group": "extensions",
           "kind": "ReplicaSet",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -79789,13 +79126,6 @@
         "operationId": "deleteCollectionPodSecurityPolicy",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -79871,13 +79201,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -79907,7 +79230,8 @@
           "group": "extensions",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -81818,13 +81142,6 @@
         "operationId": "deleteCollectionNamespacedNetworkPolicy",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -81900,13 +81217,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -81936,7 +81246,8 @@
           "group": "networking.k8s.io",
           "kind": "NetworkPolicy",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -82892,13 +82203,6 @@
         "operationId": "deleteCollectionNamespacedIngress",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -82974,13 +82278,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -83010,7 +82307,8 @@
           "group": "networking.k8s.io",
           "kind": "Ingress",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -83990,13 +83288,6 @@
         "operationId": "deleteCollectionRuntimeClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -84072,13 +83363,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -84108,7 +83392,8 @@
           "group": "node.k8s.io",
           "kind": "RuntimeClass",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -84757,13 +84042,6 @@
         "operationId": "deleteCollectionRuntimeClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -84839,13 +84117,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -84875,7 +84146,8 @@
           "group": "node.k8s.io",
           "kind": "RuntimeClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -85557,13 +84829,6 @@
         "operationId": "deleteCollectionNamespacedPodDisruptionBudget",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -85639,13 +84904,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -85675,7 +84933,8 @@
           "group": "policy",
           "kind": "PodDisruptionBudget",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -86468,13 +85727,6 @@
         "operationId": "deleteCollectionPodSecurityPolicy",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -86550,13 +85802,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -86586,7 +85831,8 @@
           "group": "policy",
           "kind": "PodSecurityPolicy",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -87493,13 +86739,6 @@
         "operationId": "deleteCollectionClusterRoleBinding",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -87575,13 +86814,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -87611,7 +86843,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -88069,13 +87302,6 @@
         "operationId": "deleteCollectionClusterRole",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -88151,13 +87377,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -88187,7 +87406,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -88645,13 +87865,6 @@
         "operationId": "deleteCollectionNamespacedRoleBinding",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -88727,13 +87940,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -88763,7 +87969,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -89237,13 +88444,6 @@
         "operationId": "deleteCollectionNamespacedRole",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -89319,13 +88519,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -89355,7 +88548,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -90804,13 +89998,6 @@
         "operationId": "deleteCollectionClusterRoleBinding",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -90886,13 +90073,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -90922,7 +90102,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -91380,13 +90561,6 @@
         "operationId": "deleteCollectionClusterRole",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -91462,13 +90636,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -91498,7 +90665,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -91956,13 +91124,6 @@
         "operationId": "deleteCollectionNamespacedRoleBinding",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -92038,13 +91199,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -92074,7 +91228,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -92548,13 +91703,6 @@
         "operationId": "deleteCollectionNamespacedRole",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -92630,13 +91778,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -92666,7 +91807,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -94115,13 +93257,6 @@
         "operationId": "deleteCollectionClusterRoleBinding",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -94197,13 +93332,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -94233,7 +93361,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -94691,13 +93820,6 @@
         "operationId": "deleteCollectionClusterRole",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -94773,13 +93895,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -94809,7 +93924,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "ClusterRole",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -95267,13 +94383,6 @@
         "operationId": "deleteCollectionNamespacedRoleBinding",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -95349,13 +94458,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -95385,7 +94487,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "RoleBinding",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -95859,13 +94962,6 @@
         "operationId": "deleteCollectionNamespacedRole",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -95941,13 +95037,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -95977,7 +95066,8 @@
           "group": "rbac.authorization.k8s.io",
           "kind": "Role",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -97459,13 +96549,6 @@
         "operationId": "deleteCollectionPriorityClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -97541,13 +96624,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -97577,7 +96653,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -98226,13 +97303,6 @@
         "operationId": "deleteCollectionPriorityClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -98308,13 +97378,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -98344,7 +97407,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -98993,13 +98057,6 @@
         "operationId": "deleteCollectionPriorityClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -99075,13 +98132,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -99111,7 +98161,8 @@
           "group": "scheduling.k8s.io",
           "kind": "PriorityClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -99793,13 +98844,6 @@
         "operationId": "deleteCollectionNamespacedPodPreset",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -99875,13 +98919,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -99911,7 +98948,8 @@
           "group": "settings.k8s.io",
           "kind": "PodPreset",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -100796,13 +99834,6 @@
         "operationId": "deleteCollectionStorageClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -100878,13 +99909,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -100914,7 +99938,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -101388,13 +100413,6 @@
         "operationId": "deleteCollectionVolumeAttachment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -101470,13 +100488,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -101506,7 +100517,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -102488,13 +101500,6 @@
         "operationId": "deleteCollectionVolumeAttachment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -102570,13 +101575,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -102606,7 +101604,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1alpha1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -103255,13 +102254,6 @@
         "operationId": "deleteCollectionCSIDriver",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -103337,13 +102329,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -103373,7 +102358,8 @@
           "group": "storage.k8s.io",
           "kind": "CSIDriver",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -103847,13 +102833,6 @@
         "operationId": "deleteCollectionCSINode",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -103929,13 +102908,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -103965,7 +102937,8 @@
           "group": "storage.k8s.io",
           "kind": "CSINode",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -104439,13 +103412,6 @@
         "operationId": "deleteCollectionStorageClass",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -104521,13 +103487,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -104557,7 +103516,8 @@
           "group": "storage.k8s.io",
           "kind": "StorageClass",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -105031,13 +103991,6 @@
         "operationId": "deleteCollectionVolumeAttachment",
         "parameters": [
           {
-            "description": "allowWatchBookmarks requests watch events with type \"BOOKMARK\". Servers that do not implement bookmarks may ignore this flag and bookmarks are sent at the server's discretion. Clients should not assume bookmarks are returned at any specific interval, nor may they assume the server will send any BOOKMARK event during a session. If this is not a watch, this field is ignored. If the feature gate WatchBookmarks is not enabled in apiserver, this field is ignored.\n\nThis field is beta.",
-            "in": "query",
-            "name": "allowWatchBookmarks",
-            "type": "boolean",
-            "uniqueItems": true
-          },
-          {
             "in": "body",
             "name": "body",
             "schema": {
@@ -105113,13 +104066,6 @@
             "name": "timeoutSeconds",
             "type": "integer",
             "uniqueItems": true
-          },
-          {
-            "description": "Watch for changes to the described resources and return them as a stream of add, update, and remove notifications. Specify resourceVersion.",
-            "in": "query",
-            "name": "watch",
-            "type": "boolean",
-            "uniqueItems": true
           }
         ],
         "produces": [
@@ -105149,7 +104095,8 @@
           "group": "storage.k8s.io",
           "kind": "VolumeAttachment",
           "version": "v1beta1"
-        }
+        },
+        "x-codegen-request-body-name": "body"
       },
       "get": {
         "consumes": [
@@ -106279,6 +105226,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106305,7 +105266,7 @@
         "schemes": [
           "https"
         ],
-        "description": "Deletes the specified namespace scoped custom object",
+        "description": "Delete collection of namespace scoped custom objects",
         "parameters": [
           {
             "schema": {
@@ -106334,6 +105295,13 @@
             "type": "string",
             "name": "propagationPolicy",
             "description": "Whether and how garbage collection will be performed. Either this field or OrphanDependents may be set, but not both. The default policy is decided by the existing finalizer set in the metadata.finalizers and the resource-specific default policy."
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106346,7 +105314,7 @@
         "consumes": [
           "*/*"
         ],
-        "operationId": "deleteNamespacedCustomObject"
+        "operationId": "deleteCollectionNamespacedCustomObject"
       },
       "parameters": [
         {
@@ -106491,6 +105459,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106517,7 +105499,7 @@
         "schemes": [
           "https"
         ],
-        "description": "Deletes the specified cluster scoped custom object",
+        "description": "Delete collection of cluster scoped custom objects",
         "parameters": [
           {
             "schema": {
@@ -106546,6 +105528,13 @@
             "type": "string",
             "name": "propagationPolicy",
             "description": "Whether and how garbage collection will be performed. Either this field or OrphanDependents may be set, but not both. The default policy is decided by the existing finalizer set in the metadata.finalizers and the resource-specific default policy."
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106558,7 +105547,7 @@
         "consumes": [
           "*/*"
         ],
-        "operationId": "deleteClusterCustomObject"
+        "operationId": "deleteCollectionClusterCustomObject"
       },
       "parameters": [
         {
@@ -106701,6 +105690,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106742,6 +105745,27 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "boolean",
+            "description": "Force is going to \"force\" Apply requests. It means user will re-acquire conflicting fields owned by other people. Force flag must be unset for non-apply patch requests.",
+            "name": "force",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106845,6 +105869,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106884,6 +105922,27 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "boolean",
+            "description": "Force is going to \"force\" Apply requests. It means user will re-acquire conflicting fields owned by other people. Force flag must be unset for non-apply patch requests.",
+            "name": "force",
+            "in": "query"
           }
         ],
         "produces": [
@@ -106943,6 +106002,13 @@
             "type": "string",
             "name": "propagationPolicy",
             "description": "Whether and how garbage collection will be performed. Either this field or OrphanDependents may be set, but not both. The default policy is decided by the existing finalizer set in the metadata.finalizers and the resource-specific default policy."
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107053,6 +106119,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107094,6 +106174,27 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "boolean",
+            "description": "Force is going to \"force\" Apply requests. It means user will re-acquire conflicting fields owned by other people. Force flag must be unset for non-apply patch requests.",
+            "name": "force",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107107,7 +106208,8 @@
         ],
         "consumes": [
           "application/json-patch+json",
-          "application/merge-patch+json"
+          "application/merge-patch+json",
+          "application/apply-patch+yaml"
         ],
         "operationId": "patchNamespacedCustomObjectScale"
       },
@@ -107209,6 +106311,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107250,6 +106366,27 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "boolean",
+            "description": "Force is going to \"force\" Apply requests. It means user will re-acquire conflicting fields owned by other people. Force flag must be unset for non-apply patch requests.",
+            "name": "force",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107353,6 +106490,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107392,6 +106543,27 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "boolean",
+            "description": "Force is going to \"force\" Apply requests. It means user will re-acquire conflicting fields owned by other people. Force flag must be unset for non-apply patch requests.",
+            "name": "force",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107451,6 +106623,13 @@
             "type": "string",
             "name": "propagationPolicy",
             "description": "Whether and how garbage collection will be performed. Either this field or OrphanDependents may be set, but not both. The default policy is decided by the existing finalizer set in the metadata.finalizers and the resource-specific default policy."
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107554,6 +106733,20 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint.",
+            "name": "fieldManager",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107595,6 +106788,27 @@
             "required": true,
             "name": "body",
             "in": "body"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "When present, indicates that modifications should not be persisted. An invalid or unrecognized dryRun directive will result in an error response and no further processing of the request. Valid values are: - All: all dry run stages will be processed",
+            "name": "dryRun",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "string",
+            "description": "fieldManager is a name associated with the actor or entity that is making these changes. The value must be less than or 128 characters long, and only contain printable characters, as defined by https://golang.org/pkg/unicode/#IsPrint. This field is required for apply requests (application/apply-patch) but optional for non-apply patch types (JsonPatch, MergePatch, StrategicMergePatch).",
+            "name": "fieldManager",
+            "in": "query"
+          },
+          {
+            "uniqueItems": true,
+            "type": "boolean",
+            "description": "Force is going to \"force\" Apply requests. It means user will re-acquire conflicting fields owned by other people. Force flag must be unset for non-apply patch requests.",
+            "name": "force",
+            "in": "query"
           }
         ],
         "produces": [
@@ -107608,7 +106822,8 @@
         ],
         "consumes": [
           "application/json-patch+json",
-          "application/merge-patch+json"
+          "application/merge-patch+json",
+          "application/apply-patch+yaml"
         ],
         "operationId": "patchNamespacedCustomObjectStatus"
       },
